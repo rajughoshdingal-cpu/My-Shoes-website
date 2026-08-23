@@ -1,0 +1,6 @@
+{
+  "name": "KICKS - Premium Gen-Z Sneaker Store",
+  "description": "A high-energy, premium Indian streetwear and sneaker e-commerce destination with dynamic drops, cart, checkout, and interactive lookbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
